@@ -1,0 +1,9 @@
+server:
+  port: 8081
+
+hello:
+  suffix: "~"
+  enabled: true
+
+
+# debug: true   ← 打开看 Conditions Evaluation Report
