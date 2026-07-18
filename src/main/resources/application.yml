@@ -1,9 +1,35 @@
+# 默认激活 dev
+spring:
+  profiles:
+    active: dev
+
+# Windows 控制台中文：与终端编码一致（GBK）
+logging:
+  charset:
+    console: GBK
+    file: UTF-8
+
+# 通用配置
+app:
+  name: DemoApp
+  version: 1
+
+---
+spring:
+  config:
+    activate:
+      on-profile: dev
 server:
   port: 8081
+app:
+  name: DemoApp-Dev
 
-hello:
-  suffix: "~"
-  enabled: true
-
-
-# debug: true   ← 打开看 Conditions Evaluation Report
+---
+spring:
+  config:
+    activate:
+      on-profile: prod
+server:
+  port: 8082
+app:
+  name: DemoApp-Prod

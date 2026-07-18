@@ -22,10 +22,9 @@
     </properties>
 
     <dependencies>
-        <!-- 不引 web，避免干扰。直接用 main 方法验证 -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter</artifactId>
+            <artifactId>spring-boot-starter-web</artifactId>
         </dependency>
 
         <dependency>

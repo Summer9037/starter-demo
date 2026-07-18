@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+<!-- 1) appender: 控制台（Windows 终端默认 GBK，需与控制台编码一致） -->
+<appender name="CONSOLE"
+class="ch.qos.logback.core.ConsoleAppender">
+    <encoder>
+        <charset>${CONSOLE_LOG_CHARSET:-GBK}</charset>
+        <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n</pattern>
+    </encoder>
+</appender>
+
+<!-- 1) appender: 文件（文件统一用 UTF-8） -->
+<appender name="FILE"
+class="ch.qos.logback.core.FileAppender">
+    <file>logs/app.log</file>
+    <encoder>
+        <charset>UTF-8</charset>
+        <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n</pattern>
+    </encoder>
+</appender>
+
+<!--2) 多环境: dev 走 DEBUG(控制台), prod走 INFO(控制台+文件)-->
+<springProfile name="dev">
+    <root level="debug">
+        <appender-ref ref="CONSOLE" />
+    </root>
+</springProfile>
+
+<springProfile name="prod">
+    <root level="info">
+        <appender-ref ref="CONSOLE" />
+        <appender-ref ref="FILE" />
+    </root>
+</springProfile>
+
+</configuration>

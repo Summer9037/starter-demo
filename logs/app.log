@@ -1,0 +1,20 @@
+2026-07-18 16:50:53.451 [main] INFO  c.e.starter.StarterDemoApplication - Starting StarterDemoApplication using Java 21.0.11 with PID 34936 (D:\W1\starter-demo\target\classes started by ASUS in D:\W1\starter-demo)
+2026-07-18 16:50:53.454 [main] INFO  c.e.starter.StarterDemoApplication - The following 1 profile is active: "prod"
+2026-07-18 16:50:54.153 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8082 (http)
+2026-07-18 16:50:54.162 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-07-18 16:50:54.163 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-18 16:50:54.165 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.24]
+2026-07-18 16:50:54.207 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-07-18 16:50:54.208 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 723 ms
+2026-07-18 16:50:54.440 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-07-18 16:50:54.459 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8082 (http) with context path '/'
+2026-07-18 16:50:54.465 [main] INFO  c.e.starter.StarterDemoApplication - Started StarterDemoApplication in 1.356 seconds (process running for 1.633)
+2026-07-18 16:51:14.810 [http-nio-8082-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-18 16:51:14.810 [http-nio-8082-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-07-18 16:51:14.811 [http-nio-8082-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-07-18 16:51:14.830 [http-nio-8082-exec-1] INFO  com.example.starter.HelloController - 用户访问 hello,name=DemoApp-Prod
+2026-07-18 16:51:14.832 [http-nio-8082-exec-1] WARN  com.example.starter.HelloController - warn 级别 - 警告
+2026-07-18 16:51:14.832 [http-nio-8082-exec-1] ERROR com.example.starter.HelloController - error 级别 - 错误
+2026-07-18 16:51:18.286 [http-nio-8082-exec-5] INFO  com.example.starter.HelloController - 用户访问 hello,name=DemoApp-Prod
+2026-07-18 16:51:18.286 [http-nio-8082-exec-5] WARN  com.example.starter.HelloController - warn 级别 - 警告
+2026-07-18 16:51:18.286 [http-nio-8082-exec-5] ERROR com.example.starter.HelloController - error 级别 - 错误
